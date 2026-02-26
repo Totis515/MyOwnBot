@@ -55,4 +55,4 @@ async def muerte(ctx):
     except asyncio.TimeoutError:
         await ctx.send("Te has tardado demasiado. La oportunidad ha pasado.")
 
-Light.run("MTQ3NDgwNjI1Mjg3Mjc5NDI2Ng.GYeynf.I0u25e1JPRXuJOEub5HGYsu27b4eAOyh9rERNs")
+Light.run("mi token aquí")
